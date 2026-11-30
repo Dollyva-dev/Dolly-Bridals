@@ -19,9 +19,37 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Dolly Bridals | Luxury Sri Lankan Bridal & Beauty Atelier — Kandy & Colombo",
+  title: "Dolly Bridals | Kandy & Colombo Bridal & Beauty Atelier",
   description:
-    "Bespoke Sri Lankan bridal artistry, Kandyan Osariya & Western bridal dressing, HD & Airbrush finishes, and luxury pre-bridal beauty care in Kandy and Colombo.",
+    "Timeless Sri Lankan bridal artistry, Kandyan Osariya & Western gown dressing, HD & Airbrush makeup, and luxury pre-bridal beauty care in Kandy and Colombo.",
+  openGraph: {
+    title: "Dolly Bridals | Kandy & Colombo Bridal & Beauty Atelier",
+    description:
+      "Timeless Sri Lankan bridal artistry, Kandyan Osariya & Western gown dressing, HD & Airbrush makeup, and luxury pre-bridal beauty care in Kandy and Colombo.",
+    siteName: "Dolly Bridals",
+    locale: "en_LK",
+    type: "website",
+    images: [
+      {
+        url: "/images/hero-kandyan.webp",
+        width: 1200,
+        height: 1600,
+        alt: "Dolly Bridals Sri Lankan Kandyan Bridal Artistry",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Dolly Bridals | Kandy & Colombo Bridal & Beauty Atelier",
+    description:
+      "Timeless Sri Lankan bridal artistry, Kandyan Osariya & Western gown dressing, HD & Airbrush makeup, and luxury pre-bridal beauty care in Kandy and Colombo.",
+    images: ["/images/hero-kandyan.webp"],
+  },
+  icons: {
+    icon: `data:image/svg+xml,${encodeURIComponent(
+      '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><circle cx="32" cy="32" r="32" fill="#2A211D"/><text x="32" y="43" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="#B68D4C">D</text></svg>'
+    )}`,
+  },
 };
 
 export default function RootLayout({
