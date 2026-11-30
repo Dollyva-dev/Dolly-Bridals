@@ -199,15 +199,13 @@ export default function Booking({
                         >
                           Event or Appointment Date
                         </label>
-                        <div className="relative">
-                          <input
-                            id="booking-date"
-                            type="date"
-                            value={eventDate}
-                            onChange={(e) => setEventDate(e.target.value)}
-                            className="w-full px-4 py-3 bg-[#FAF7F2] border border-[#E5DACB] text-sm text-[#2A211D] focus:outline-none focus:border-[#B68D4C] transition-colors"
-                          />
-                        </div>
+                        <input
+                          id="booking-date"
+                          type="date"
+                          value={eventDate}
+                          onChange={(e) => setEventDate(e.target.value)}
+                          className="w-full px-4 py-3 bg-[#FAF7F2] border border-[#E5DACB] text-sm text-[#2A211D] focus:outline-none focus:border-[#B68D4C] transition-colors"
+                        />
                       </div>
                     </div>
 

@@ -166,7 +166,7 @@ export default function Contact() {
 
         {/* Minimal Footer Bar */}
         <div className="pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-[#E5DACB]/70">
-          <p>&copy;  2026 Dollyva. All rights reserved.</p>
+          <p>&copy; 2026 Dolly Bridals. All rights reserved.</p>
 
           <nav aria-label="Footer Quick Links" className="flex flex-wrap justify-center gap-5">
             {NAV_LINKS.map((link) => (

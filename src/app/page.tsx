@@ -10,6 +10,7 @@ import Reviews from "@/components/Reviews";
 import Booking from "@/components/Booking";
 import Contact from "@/components/Contact";
 import BridalTipsModal from "@/components/BridalTipsModal";
+import BackToTopButton from "@/components/BackToTopButton";
 
 export default function HomePage() {
   const [selectedService, setSelectedService] = useState("Bridal Makeup & Hair");
@@ -40,6 +41,8 @@ export default function HomePage() {
         isOpen={prepTipsOpen}
         onClose={() => setPrepTipsOpen(false)}
       />
+
+      <BackToTopButton />
     </div>
   );
 }
